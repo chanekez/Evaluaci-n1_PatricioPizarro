@@ -1,0 +1,44 @@
+{
+  "Madrid": {
+    "pais": "España",
+    "fecha": "2023-11-15",
+    "unidades": "imperial",
+    "actual": {
+      "temp": 65.3,
+      "humedad": 65,
+      "condicion": "Parcialmente nublado"
+    },
+    "pronostico_proximo": {
+      "2023-11-16": {"max": 68, "min": 53.6, "precip": 10},
+      "2023-11-17": {"max": 62.6, "min": 48.2, "precip": 30}
+    }
+  },
+  "Buenos Aires": {
+    "pais": "Argentina",
+    "fecha": "2023-11-15",
+    "unidades": "imperial",
+    "actual": {
+      "temp": 77.4,
+      "humedad": 78,
+      "condicion": "Soleado"
+    },
+    "pronostico_proximo": {
+      "2023-11-16": {"max": 82.4, "min": 66.2, "precip": 0},
+      "2023-11-17": {"max": 78.8, "min": 64.4, "precip": 5}
+    }
+  },
+  "Ciudad de México": {
+    "pais": "México",
+    "fecha": "2023-11-15",
+    "unidades": "imperial",
+    "actual": {
+      "temp": 71.6,
+      "humedad": 45,
+      "condicion": "Despejado"
+    },
+    "pronostico_proximo": {
+      "2023-11-16": {"max": 75.2, "min": 57.2, "precip": 0},
+      "2023-11-17": {"max": 73.4, "min": 55.4, "precip": 10}
+    }
+  }
+}
